@@ -9,7 +9,7 @@ The currently available features for both training and inference tasks are as fo
 
 * <ins> Lead time product </ins> : The available time unit the product gets expired. It is the difference between the expiration date and the time of reading;
 
-* <ins> </ins> Product's price: The price of the product at the time of reading; __Note that if for a product a promotion is running at the time of reading, then the product's price will be adjusted accordingly__. For example, if the price of an item is \$X and the promotion rule is to buy $m$ units get $n>m$, then the adjusted price is $X*m/n$.
+* <ins> </ins> Product's price: The price of the product at the time of reading; __Note that if for a product a promotion is running at the time of reading, then the product's price will be adjusted accordingly__. For example, if the price of an item is \$x and the promotion rule is to buy $m$ units get $n>m$, then the adjusted price is $(x*m)/n$.
 * <ins> </ins> 
 * <ins> </ins>
 
