@@ -7,10 +7,20 @@ The currently available features for both training and inference tasks are as fo
 
 * <ins> Product ID ( $p_i$ ) </ins>: Item's product ID;
 
-* <ins> Lead time product </ins> : The available time unit the product gets expired. It is the difference between the expiration date and the time of reading;
+* <ins> Lead time product </ins> : The available time unit the product gets expired. It is the difference between the expiration date and the time of reading; It must be greater than 1.
 
-* <ins> </ins> Product's price: The price of the product at the time of reading; __Note that if for a product a promotion is running at the time of reading, then the product's price will be adjusted accordingly__. For example, if the price of an item is \$x and the promotion rule is to buy $m$ units get $n>m$, then the adjusted price is $(x*m)/n$.
-* <ins> </ins> 
+
+* <ins> Product's price </ins>: The price of the product at the time of reading; __Note that if for a product promotion is running at the time of reading, then the product's price will be adjusted accordingly__. For example, if the price of an item is $x$ and the promotion rule is to buy $m$ units get $n>m$, then the adjusted price is $(x*m)/n$. Add new business roles here. This feature must be non-negative.
+
+* <ins> Product range </ins> : Variations of a single product that are made in order to create similar yet distinctly different products. It should be greater than 1;
+
+
+* <ins> Average of competitors' price </ins> The average price of other retailers that sell the same product or one of the product range items. This number is based on the corresponding web scraping of retailers' online shopping websites 24 hours prior to 9:00 PM of the reported date. If there aren't any competitors, then the price of the supplier will be used instead and it must be a non-negative number.
+
+* <ins> Category ID </ins> The product's category. Such categories segment the products into groups.
+
+## Store's Feature:
+
 * <ins> </ins>
 
 * Store ID ($s_i$): Store's ID;
