@@ -2,7 +2,7 @@
 This repo is an open-source demand forecasting engine that can be used for inventory optimization tasks in retails or any problems with constraint capacity optimization. The demand forecasting can be done at different granularity levels according to the input configuration file. It has been developed in Python and deployed using various AWS services.
 From a high-level perspective it features the followings:
 
-## Data Preprocessing and Quality Check:
+## [Data Preprocessing and Quality Check](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check): 
 
 
 ## Model Training and Tuning
