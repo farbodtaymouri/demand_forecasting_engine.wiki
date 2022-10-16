@@ -21,7 +21,7 @@ The currently available features for both training and inference tasks are as fo
 
 * <ins> Category ID </ins> The product's category. Such categories segment the products into groups.
 
-## Store's Feature:
+## Store's Features:
 
 * <ins> Store ID </ins>: The id of the store where the product is sold.
 
@@ -29,6 +29,15 @@ The currently available features for both training and inference tasks are as fo
 
 * <ins> Store's Longitude </ins> The latitude of the store where the product is sold. It must be in $[-180, 80]$.
 
-* <ins> </ins>
+* <ins> Store's suburb </ins> The suburb of the store where the product is sold. The value must be available in the suburb dictionary.
 
-## Events Feature
+* <ins> Store's state </ins> The state of the store where the product is sold. The valid values are WA, VIC, NSW, NT, and QLD.
+
+## Events Features:
+
+* <ins> wday </ins>: The id of the weekday, starting from Saturday.
+
+* <ins> month </ins>: The month of the date.
+
+* <ins> year </ins>: The year of the date.
+
