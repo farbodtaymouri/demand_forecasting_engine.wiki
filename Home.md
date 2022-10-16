@@ -11,9 +11,7 @@ From a high-level perspective it features the followings:
 
 ## Model Serving and Deployment
 
-* Chech the input data quality for both training and inference (serve);
-* Training at different level of granularity according to the input configuration data;
-* Saving the trained models with the best parameters in the `AWS Model Regiostry`;
+
 
 
 
