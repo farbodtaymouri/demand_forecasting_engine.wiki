@@ -3,6 +3,8 @@ The currently available features for both training and inference tasks are as fo
 
 ## Product features:
 
+* <ins>Date</ins> : The date in a “y-m-d” format.
+
 * <ins>Unit sale of a product per day ( $d_i$ ) </ins>: It shows the unit sale (demand) for a given product $d_i$. Note that this number is reported per each sale store from 9:00 PM of the previous day to 9:00 PM of the reported date;
 
 * <ins> Product ID ( $p_i$ ) </ins>: Item's product ID;
@@ -21,10 +23,12 @@ The currently available features for both training and inference tasks are as fo
 
 ## Store's Feature:
 
+* <ins> Store ID </ins>: The id of the store where the product is sold.
+
+* <ins> Store's Latitude </ins> The latitude of the store where the product is sold. It must be in $[-90, 90]$.
+
+* <ins> Store's Longitude </ins> The latitude of the store where the product is sold. It must be in $[-180, 80]$.
+
 * <ins> </ins>
 
-* Store ID ($s_i$): Store's ID;
-
-* Store's Latitude ($la_i$);
-
-* Store's Longitude
+## Events Feature
