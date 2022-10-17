@@ -79,6 +79,9 @@ The following transformations are in the pipeline to make the input features rea
 * Ordinary features: Such features, e.g., wday and month, are transformed using [Fourier transform](https://en.wikipedia.org/wiki/Fourier_transform)
 
 # Integration and Unit Tests:
+![ ](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/test_pipeline.png "Testing Pipeline")
+
+
 Several unit tests need to be done. 
 
 ## Code Unit Test:
@@ -87,7 +90,8 @@ Any changes to each individual function must pass the existing test. A simple un
 ## Data Quality test:
 Such tests must be run every time for both the ETL process to check the quality of data such as validation of input feature values, input data format, etc.
 
-## Integration Test: It is necessary to perform such a test before a new commit is made to the code repository. An example of the integration test is to check the required steps in the preprocessing pipeline are executed in the right order.  
+## Integration Test: 
+It is necessary to perform such a test before a new commit is made to the code repository. An example of the integration test is to check the required steps in the preprocessing pipeline are executed in the right order.  
 
 
 
