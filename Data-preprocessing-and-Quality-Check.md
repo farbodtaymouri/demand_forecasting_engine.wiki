@@ -1,13 +1,11 @@
 # Data gathering and ETL
-![Data pipeline architecture \label{mylabel}](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/input_data_pipeline.png "High-level data pipeline architecture")
-
-The high-level architecture in See figure \ref{mylabel}.
+![Data pipeline architecture ](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/input_data_pipeline.png "High-level data pipeline architecture")
 
 
 
 
 # Input Features:
-The currently available features for both training and inference tasks are as follows. It must be noted that some features are static, e.g., Store's suburb, meaning that their values do not change overtime.
+The currently available features for both training and inference tasks are as follows. It must be noted that some features are static, e.g., Store's suburb, meaning that their values do not change over time.
 
 ## Product features:
 
