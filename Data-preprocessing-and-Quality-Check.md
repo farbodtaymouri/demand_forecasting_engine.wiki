@@ -77,3 +77,13 @@ The following transformations are in the pipeline to make the input features rea
 * Continuous features: Such features are normalized using min-max normalization or using mean/std;
 * Categorical features: Such features are transformed into one-hot encoding;
 * Ordinary features: Such features, e.g., wday and month, are transformed using [Fourier transform](https://en.wikipedia.org/wiki/Fourier_transform)
+
+# Integration and Unit Tests:
+Several unit tests need to be done. 
+
+## Code Unit Test:
+Any changes to each individual function must pass the existing test. A simple unit test could be to check the input format of data, and the location of input and output data.
+
+
+
+
