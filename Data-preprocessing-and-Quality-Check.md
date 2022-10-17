@@ -1,4 +1,5 @@
 # Data gathering and ETL
+![Data pipeline architecture](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/input_data_pipeline.png)
 
 
 # Input Features:
