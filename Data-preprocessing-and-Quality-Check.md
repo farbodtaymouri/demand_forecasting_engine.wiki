@@ -82,7 +82,7 @@ The following transformations are in the pipeline to make the input features rea
 ![ ](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/test_pipeline.png "Testing Pipeline")
 
 
-Several unit tests need to be done. 
+Several tests need to be done. 
 
 ## Code Unit Test:
 Any changes to each individual function must pass the existing test. A simple unit test could be to check the output format of data after preprocessing, and the location of input and output data in S3.
