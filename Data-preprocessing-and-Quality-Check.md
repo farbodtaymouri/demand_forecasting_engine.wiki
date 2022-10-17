@@ -1,3 +1,6 @@
+# Data gathering and ETL
+
+
 # Input Features:
 The currently available features for both training and inference tasks are as follows. It must be noted that some features are static, e.g., Store's suburb, meaning that their values do not change overtime.
 
