@@ -8,10 +8,12 @@ The main difference between Task Runners is their frequencies. For serving, the 
 
 ![ ](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/granulariy_level.png "Granularity level of data")
 
+The above picture shows the structure and different granularity levels of the data that can be used for point estimates in demand forecasting. At the finest granularity level, the demand for each item/store, can be considered as a timeseries. Thus, if we have $m$ unique items and $n$ unique stores across Austrlia then $m*n$ separate timeseries are avaialbe. 
+
 # Input Features:
 The currently available features for both training and inference tasks are as follows. It must be noted that some features are static, e.g., Store's suburb, meaning that their values do not change over time.
 
-## Product features:
+## Product Features:
 
 * <ins>Date</ins> : The date in a “y-m-d” format.
 
