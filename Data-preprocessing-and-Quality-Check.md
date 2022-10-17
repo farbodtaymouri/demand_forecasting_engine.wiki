@@ -62,6 +62,12 @@ The currently available features for both training and inference tasks are as fo
 * <ins> special event </ins>: The name of special event, i.e., 'Easter Holiday'. The valid values are from the input data dictionary.
 
 
-![ ](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/data_normalization.png "Feature engineering")
+
 # Feature Engineering and Encoding:
+
+![ ](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/data_normalization.png "Feature engineering")
+
 To make the input data in the right format for the machine learning models, the following transformations are done:
+* Continuous features: Such features are normalized using min-max normalization or using mean/std;
+* Categorical features: Such features are transformed into one-hot encoding;
+* Ordinary features: Such features are transformed using [Fourier transform](https://en.wikipedia.org/wiki/Fourier_transform)
