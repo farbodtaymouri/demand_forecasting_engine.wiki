@@ -1,5 +1,9 @@
 # Data gathering and ETL
-![Data pipeline architecture](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/input_data_pipeline.png)
+![Data pipeline architecture \label{mylabel}](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/input_data_pipeline.png "High-level data pipeline architecture")
+
+The high-level architecture in See figure \ref{mylabel}.
+
+
 
 
 # Input Features:
