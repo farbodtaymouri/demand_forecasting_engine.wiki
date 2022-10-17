@@ -1,7 +1,7 @@
 # Data gathering and ETL
 ![Data pipeline architecture ](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/input_data_pipeline.png "High-level data pipeline architecture")
 
-The ETL process for the demand forecasting engine is depicted here. Two AWS Task Runners are responsible for gathering the required data for training and serving (inference). Two Task Runners have the same responsibility, i.e., running AWS Data PipeLine to gather the required data from different sources.
+The ETL process for the demand forecasting engine is depicted here. Two AWS Task Runners are responsible for gathering the required data for training and serving (inference) tasks. Two Task Runners have the same responsibility, i.e., running AWS Data PipeLine to gather the required data from different sources.
 The main difference between Task Runners is their frequencies. For serving, the corresponding Task Runner runs at a specific time of the day (e.g., 9 PM) whereas for training the Task Runner runs every 40 days (configurable). Both tasks, load the results into AWS S3 buckets for the downstream tasks.
 
 ![ ](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/granulariy_level.png "Granularity level of data")
