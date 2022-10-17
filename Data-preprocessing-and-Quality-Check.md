@@ -61,3 +61,5 @@ The currently available features for both training and inference tasks are as fo
 
 * <ins> special event </ins>: The name of special event, i.e., 'Easter Holiday'. The valid values are from the input data dictionary.
 
+# Feature Engineering and Encoding:
+
