@@ -68,10 +68,12 @@ The currently available features for both training and inference tasks are as fo
 ![ ](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/data_normalization.png "Feature engineering")
 
 To make the input data in the right format for the machine learning models the input dataset needs to be preprocessed.
+
 ## Imputing Missing Value:
 This application uses backward filling to impute missing values regardless of the aggregation level of the timeseries data. The window length determines how many past observations must be considered in order to impute the missing value in the backward-filling algorithm. It is based on a weighted average of past observations.
 
-the following transformations are done:
+## Feature Encoding:
+The following transformations are in the pipeline to make the input features readable for the machine learning models:
 * Continuous features: Such features are normalized using min-max normalization or using mean/std;
 * Categorical features: Such features are transformed into one-hot encoding;
 * Ordinary features: Such features, e.g., wday and month, are transformed using [Fourier transform](https://en.wikipedia.org/wiki/Fourier_transform)
