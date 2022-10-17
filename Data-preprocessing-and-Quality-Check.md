@@ -14,7 +14,7 @@ The currently available features for both training and inference tasks are as fo
 
 * <ins>Unit sale of a product per day ( $d_i$ ) </ins>: It shows the unit sale (demand) for a given product $d_i$. Note that this number is reported per each sale store from 9:00 PM of the previous day to 9:00 PM of the reported date;
 
-* <ins> Item ID ( $p_i$ ) </ins>: Item's product ID;
+* <ins> Item ID  </ins>: Item's product ID;
 
 * <ins> Lead time product </ins> : The available time unit the product gets expired. It is the difference between the expiration date and the time of reading; It must be greater than 1.
 
