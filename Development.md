@@ -1,1 +1,1 @@
-TBA
+As mentioned in [Data Preprocessing and Quality Check](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check)
