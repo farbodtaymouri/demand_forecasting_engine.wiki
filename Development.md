@@ -6,4 +6,4 @@ $$
 d_i = f(d_{i-1},..., d_{i-k}) + g(x_1,...,x_n) + \epsilon
 $$
 
-Where $x_1,...x_n$ are the features or appropriate aggregation of them defined in [Input Features](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check#input-features). Two functions $f()$ and $g()$ are nonlinear mappings where the former maps the contribution of the past $k$ previous demand values, and the latter maps the contribution of other input features related to $d_{i-1}$ to $d_i$.
+Where $x_1,...x_n$ are the features or appropriate aggregation of them defined in [Input Features](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check#input-features). Two functions $f()$ and $g()$ are nonlinear mappings where the former maps the contribution of the __sequence__ of the past $k$ previous demand values, and the latter maps the contribution of other input features related to $d_{i-1}$ to $d_i$. In that formula, $\epsilon$ is the error that can not be captured by the model.
