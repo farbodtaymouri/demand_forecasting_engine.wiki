@@ -16,7 +16,7 @@ The above picture shows the structure and different granularity levels of the da
 Any aggregation level between the mentioned cases are possible. For example, one can use the unit sales of all products, aggregated for each state.
 
 # Input Features:
-The currently available features for both training and inference tasks are as follows. It must be noted that some features are static, e.g., Store's suburb, meaning that their values do not change over time. Also, note that, if the downstream demand forecasting needs to be done at an aggregation level, then derived features can be used as well. For example, if one wants to forecast the demand at the category/suburb level (i.e., unit sale of all products aggregated for each category across per suburb) then the average, sum, and standard deviation of some features can be used as additional features.
+The currently available features for both training and inference tasks are as follows. It must be noted that some features are static, e.g., Store's suburb, meaning that their values do not change over time. Also, note that, if the downstream demand forecasting needs to be done at an aggregation level, then derived features can be used as well. For example, if one wants to forecast the demand at the category/suburb level (i.e., unit sale of all products aggregated for each category per suburb) then the average, sum, and standard deviation of some features can be used as additional features.
 
 
 ## Product Features:
