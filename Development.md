@@ -20,18 +20,18 @@ d_i^{2} \\
 ...     \\
 d_i^{m} \\
 \end{array}\right)=
-\left(\begin{array}{cc} 
+f( \left(\begin{array}{cc} 
 d_{i-1}^{1} & ... & d_{i-k}^{1} \\
 d_{i-1}^{2} & ... & d_{i-k}^{2}\\ 
 ...     & ... & ...\\
 d_{i-1}^{m} & ... & d_{i-k}^{m}\\
-\end{array}\right)+
-\left(\begin{array}{cc} 
+\end{array}\right) ) +
+g( \left(\begin{array}{cc} 
 x_1^{1} & ... & x_n^{1} \\
 x_1^{2} & ... & x_n^{2} \\ 
 ...     & ... & ...\\
 x_1^{m} & ... & x_n^{m} \\
-\end{array}\right)+
+\end{array}\right) ) +
 \left(\begin{array}{cc} 
 \epsilon_i^{1} \\
 \epsilon_i^{2} \\ 
@@ -40,4 +40,4 @@ x_1^{m} & ... & x_n^{m} \\
 \end{array}\right)
 $$ 
 
-
+In the above formula, the vector of timeseries on the right-hand side of the equation is denoted by **$\mathbf{d}_{m*1}$**,the matrix of timeseries on the left-hand side is denoted by,, the matrix of features is shown by, and the error vector is shown by **$\mathbf{d}_{m*1}$**
