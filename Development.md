@@ -3,11 +3,41 @@
 As mentioned in [Data Aggregation and Granularity Level](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check#data-aggregation-and-granularity-level), the points estimate of the demand can be done at different granularity levels. Thus, regardless of the underlying algorithm, the point estimate of the demand at an arbitrary aggregation level is defined as follows:
 
 $$
-d_i = f(d_{i-1},..., d_{i-k}) + g(x_1,...,x_n) + \epsilon
+d_i^{j} = f(d_{i-1}^{j},..., d_{i-k}^{j}) + g(x^{j}_1,...,x^{j}_n) + \epsilon^{j}
 $$
 
-Where $d_i$ is the demand at the day $i$ in the sequence for an item per store at the finest granularity level.
-$x_1,...x_n$ are the features or appropriate aggregation of them defined in [Input Features](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check#input-features). Two functions $f()$ and $g()$ are nonlinear mappings where the former maps the contribution of the __sequence__ of the past $k$ previous demand values, and the latter maps the contribution of other input features related to $d_{i-1}$ to $d_i$. In that formula, $\epsilon$ is the error that can not be captured by the model.
+Where $d_i^{j}$ is the demand at the day $i$ in the sequence for item $j$ per store at the finest granularity level.
+$x_1,...x_n$ are the features or appropriate aggregation of them defined in [Input Features](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check#input-features). Two functions $f()$ and $g()$ are nonlinear mappings where the former maps the contribution of the __sequence__ of the past $k$ previous demand values, and the latter maps the contribution of other input features related to $d_{i-1}^{j}$ to $d_i^{j}$. In that formula, $\epsilon^{j}$ is the error that can not be captured by the model.
 
-__Important Note__: Although from the theoretical perspective, a point estimate of demand at the finest granularity level is possible, it is not recommended in practice due to data sparsity, adding more variables to the model, increasing the overfitting effect.
+__Important Note__: Although from the theoretical perspective, a point estimate of demand at the finest granularity level is possible, it is not recommended in practice due to data sparsity, adding more variables to the model, increasing training and serving times, and might increasing the overfitting effect.
+
+The matrix formulation of the above equation for all $m$ entities (item or aggregated ones) is as follows:
+
+$$
+\left(\begin{array}{cc} 
+d_i^{1} \\
+d_i^{2} \\ 
+...     \\
+d_i^{m} \\
+\end{array}\right)=
+\left(\begin{array}{cc} 
+d_{i-1}^{1} & ... & d_{i-k}^{1} \\
+d_{i-1}^{2} & ... & d_{i-k}^{2}\\ 
+...     & ... & ...\\
+d_{i-1}^{m} & ... & d_{i-k}^{m}\\
+\end{array}\right)+
+\left(\begin{array}{cc} 
+x_1^{1} & ... & x_n^{1} \\
+x_1^{2} & ... & x_n^{2} \\ 
+...     & ... & ...\\
+x_1^{m} & ... & x_n^{m} \\
+\end{array}\right)+
+\left(\begin{array}{cc} 
+\epsilon_i^{1} \\
+\epsilon_i^{2} \\ 
+...     \\
+\epsilon_i^{m} \\
+\end{array}\right)
+$$ 
+
 
