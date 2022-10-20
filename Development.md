@@ -1,3 +1,9 @@
 # Data Modeling and Problem Formulation
 
-As mentioned in [Data Aggregation and Granularity Level](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check#data-aggregation-and-granularity-level) The point estimate of the demand can be done at different granularity levels. Thus, regardless of the underlying algorithm
+As mentioned in [Data Aggregation and Granularity Level](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check#data-aggregation-and-granularity-level) the points estimate of the demand can be done at different granularity levels. Thus, regardless of the underlying algorithm, the point estimate of the demand at an arbitrary aggregation level is defined as follows:
+
+$$
+d_i = f(d_{(i-1)}, x_1,...,x_n) + \epsilon
+$$
+
+Where $x_1,...x_n$ are the features or appropriate aggregation of them defined in [Input Features](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check#input-features)
