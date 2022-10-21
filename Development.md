@@ -64,3 +64,18 @@ Given the unit cell defined in the previous section, the training architecture a
 * For training, we feed each unit cell with the observed demand and the contextual feature matrices and we get the forecasting vector which then can be compared with the corresponding ground truth vector to calculate the error and backpropagate it to update the cell weights.
 
 * For inference, since we do not have the ground truth demand values, the demand matrix at each step is based on the predictions from the previous steps. Although this way provides both long and short-term forecasting, it cascades the error from one step to the other step. 
+
+## Training Metric
+
+Several metrics can be considered for evaluating a forecasted timeseries against the corresponding ground truth timeseries. For this development, __Root Mean Squared Scaled Error (RMSSE)__ is used. 
+
+Let's assume that the unit sold (or variants of its aggregation) for item $j$ at time $i$ is $d_i^j$, and the corresponding prediction is $\hat{d}_i^j$,
+then if the demand forecasting is done for a window of length $h$, the RMSSE value is calculated as follows:
+
+
+
+![image](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/RMSSE.png )
+
+
+
+
