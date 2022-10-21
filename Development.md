@@ -61,4 +61,6 @@ Given the unit cell defined in the previous section, the training architecture a
  
 ![Training Inference ](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/closed_loop_training.png)
 
-* For training we feed each unit cell with the observed demand and the contextual feature and we get the forecasting vector which then can be compared with the corresponding ground truth vector to calculate the error and backpropagate it to update the cell weights.
+* For training, we feed each unit cell with the observed demand and the contextual feature matrices and we get the forecasting vector which then can be compared with the corresponding ground truth vector to calculate the error and backpropagate it to update the cell weights.
+
+* For inference, since we do not have the ground truth demand values, the demand matrix at each step is based on the predictions from the previous steps. Although this way provides both long and short-term forecasting, it cascades the error from one step to the other step. 
