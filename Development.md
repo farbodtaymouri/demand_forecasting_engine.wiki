@@ -76,6 +76,17 @@ then if the demand forecasting is done for a window of length $h$, the RMSSE val
 
 ![image](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/RMSSE.png )
 
+In that formula:
+*  The numerator shows the squared sum of error of demand forecasting for the window of length $h$.
+*  The denominator shows the mean squared error for guessing the demand value from its previous observation in the training data.
 
+The smaller the RMSSE value shows the greater the predictability provided by the model. RMSSE value close to one shows that the demand forecasting provided by the model is close to guessing it from the previous demand value.
+
+Note that, given the aggregation level, the RMSSE value must be computed for all timeseries demands. Let's say we are estimating demand for 10 timeseries then the __Weighted RMSSE (WRMSSE)__ is defined as follows:
+
+
+$$
+WRMSSE = \sum_{i=1}^10 w_i* RMSSE_i
+$$  
 
 
