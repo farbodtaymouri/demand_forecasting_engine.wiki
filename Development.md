@@ -40,16 +40,25 @@ x_1^{m} & ... & x_n^{m} \\
 \end{array}\right)
 $$ 
 
-In the above formula, the vector of timeseries on the right-hand side of the equation is denoted by **$\mathbf{d}_i$** $\in R^{m* 1}$, the matrix of timeseries on the left-hand side is denoted by **$\mathbf{D}_i$** $\in R^{m* k}$ the matrix of features is shown by **$\mathbf{X}_{i}$** $\in R^{m* n}$, and the error vector is shown by **$\mathbf{\epsilon}_{i}$** $\in R^{m* 1}$.
+In the above formula, the vector of timeseries on the right-hand side of the equation is denoted by **$\mathbf{d}_i$** $\in R^{m* 1}$, the matrix of timeseries on the left-hand side is denoted by **$\mathbf{D}_{i-1}$** $\in R^{m* k}$ the matrix of features is shown by **$\mathbf{X}_{i}$** $\in R^{m* n}$, and the error vector is shown by **$\mathbf{\epsilon}_{i}$** $\in R^{m* 1}$.
  Using the above formulation the goal is to estimate non-linear mappings $f()$ and $g()$ using historical data that give use a demand forecast vector given preivouis observed demands and other input (contextual features). 
+
+## Unit Cell Architecture of Demand Forecasting Engine
 
 The following shows the unit cell architecture used in the demand forecasting engine. The output of the cell, **$\hat{\mathbf{d}}_i$** is the forecasting for **$\mathbf{d}_i$**.
 
 ![Demand Forecasting Engine Unit Cell](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/demand_forecasting_cell.png)
 
-* The combination of LSTM cells capture the long short-term demand dependencies through time based only previous observed demands. Such LSTM cells are constitute $f()$
+* The combination of LSTM cells capture the long short-term demand dependencies through time based only previously observed demands. Such LSTM cells are constitute $f()$
 * The contextual feature **$\mathbf{X_i}$** at time stamp $i$ is mapped into an embedding feature space using a dense fully connected layer. This mapping, $g()$,  allows us to capture any association between contextual features such as the association between seasonality and the product range.
 
 * The last layer combine the prediction of LSTM which is purely based on previous demands with the embedded contextual features to correct the forecasting value. 
 
 Note that the FC layer on top of the cell is equpied with __ReLU__ unit to ensure that the demand is always non-negative.
+
+## Demand Forecasting Engine Architecture
+Given the unit cell defined in the previous section, the training architecture and the serving architecture are depicted as follow:
+ 
+![Training Inference ](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/closed_loop_training.png)
+
+* For training we feed each unit cell with the observed demand and the contextual feature and we get the forecasting vector which then can be compared with the corresponding ground truth vector to calculate the error and backpropagate it to update the cell weights.
