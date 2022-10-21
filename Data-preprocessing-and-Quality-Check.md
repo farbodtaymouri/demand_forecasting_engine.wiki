@@ -84,14 +84,14 @@ The following transformations are in the pipeline to make the input features rea
 
 Several tests need to be done. 
 
-## Code Unit Test:
-Any changes to each individual function must pass the existing test. A simple unit test could be to check the output format of data after preprocessing, and the location of input and output data in S3.
+## Structural Unit Test:
+Any changes to each individual function must pass the existing structural or white box unit tests. A simple unit test could be to check the output format of data after preprocessing, and the location of input and output data in S3.
 
 ## Data Quality test:
 Such tests must be run every time for both the ETL process to check the quality of data such as validation of input feature values, input data format, etc.
 
 ## Integration Test: 
-It is necessary to perform such a test before a new commit is made to the code repository. An example of the integration test is to check the required steps in the preprocessing pipeline are executed in the right order.  
+It is necessary to perform such a test before a new commit or a merge is made to the code repository. An example of the integration test is to check the required steps in the preprocessing pipeline are executed in the right order.  
 
 
 
