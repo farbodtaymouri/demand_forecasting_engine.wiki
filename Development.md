@@ -41,3 +41,5 @@ x_1^{m} & ... & x_n^{m} \\
 $$ 
 
 In the above formula, the vector of timeseries on the right-hand side of the equation is denoted by **$\mathbf{d}_i$** $\in R^{m* 1}$, the matrix of timeseries on the left-hand side is denoted by **$\mathbf{D}_i$** $\in R^{m* k}$ the matrix of features is shown by **$\mathbf{X}_{i}$** $\in R^{m* n}$, and the error vector is shown by **$\mathbf{\epsilon}_{i}$** $\in R^{m* 1}$.
+
+![Demand Forecasting Engine Unit Cell](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/demand_forecasting_cell.png)
