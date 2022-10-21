@@ -3,7 +3,7 @@ This repo is an open-source demand forecasting engine that can be used for inven
 From a high-level perspective it features the followings:
 
 ## Coding Policies, Roles, and Conventions.
-All the developed codes in this repository follow PEP 8, https://peps.python.org/pep-0008/, rules.
+All the developed codes in this repository follow Python Enhances Proposals 8 (PEP 8), https://peps.python.org/pep-0008/, rules.
 
 # Table of Contents
 1. [Data Preprocessing and Quality Check](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check)
