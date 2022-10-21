@@ -40,4 +40,4 @@ x_1^{m} & ... & x_n^{m} \\
 \end{array}\right)
 $$ 
 
-In the above formula, the vector of timeseries on the right-hand side of the equation is denoted by **$\mathbf{d}_{m*1}$**,the matrix of timeseries on the left-hand side is denoted by,, the matrix of features is shown by, and the error vector is shown by **$\mathbf{d}_{m*1}$**
+In the above formula, the vector of timeseries on the right-hand side of the equation is denoted by **$\mathbf{d}_{m*1}$**,the matrix of timeseries on the left-hand side is denoted by **$\mathbf{D}_{m*k}$** the matrix of features is shown by **$\mathbf{X}_{m*n}$**, and the error vector is shown by **$\mathbf{\epsilon}_{m*1}$**
