@@ -86,7 +86,9 @@ Note that, given the aggregation level, the RMSSE value must be computed for all
 
 
 $$
-WRMSSE = \sum_{i=1}^10 w_i* RMSSE_i
+WRMSSE = \sum_{i=1}^{10} w_i* RMSSE_i
 $$  
+
+Where $w_i$ is the weight for RMSSE of item $i$.
 
 
