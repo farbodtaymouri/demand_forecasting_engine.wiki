@@ -67,7 +67,9 @@ Given the unit cell defined in the previous section, the training architecture a
 
 
 # Training, Tuning, and Calibration
+Training the above demand forecasting architecture is done by considering the first $%70$ observed demand values for the training, the next $%10$ for the tuning hyper parameters and the remaining for the testing. __Note that, all training, tuning, and testing are in chronological order.__
 
+In order to train and evaluate the performance more accurately, it is highly recommended to use a dataset that provides enough observations to account for periodic or seasonal effects.
 
 
 
