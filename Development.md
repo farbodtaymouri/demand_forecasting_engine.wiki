@@ -89,6 +89,6 @@ $$
 WRMSSE = \sum_{i=1}^{10} w_i* RMSSE_i
 $$  
 
-Where $w_i$ is the weight for RMSSE of item $i$.
+Where $w_i$ is the weight for RMSSE of item $i$. Note that such weights can be in different ways in the input config file. However, the dafualt value is based on the generated revenue for each timeseries.
 
 
