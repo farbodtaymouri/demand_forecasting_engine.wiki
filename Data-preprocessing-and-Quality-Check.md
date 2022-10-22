@@ -58,7 +58,7 @@ The currently available features for both training and inference tasks are as fo
 
 # Feature Engineering and Encoding:
 ![ ](https://github.com/farbodtaymouri/demand_forecasting_engine/blob/main/gitimage/data_normalization.png "Feature engineering")
-To make the input data in the right format for the machine learning models the input dataset needs to be preprocessed.
+To make the input data in the right format for the machine learning models the input dataset needs to be preprocessed. All steps can be done using AWS SageMaker.
 ## Imputing Missing Value:
 This application uses backward filling to impute missing values regardless of the aggregation level of the timeseries data. The window length determines how many past observations must be considered in order to impute the missing value in the backward-filling algorithm. It is based on a weighted average of past observations.
 ## Feature Encoding:
