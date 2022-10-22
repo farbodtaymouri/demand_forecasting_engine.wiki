@@ -75,7 +75,9 @@ Such values can be changed from the input configuration file.
 
 * To understand which parameters of the architecture can be configured, see the configuration file.
 
-* Tuning the model's parameter is done using reinforcement learning. If you don't specify which paramters to change the default values in the configuration file will be used.
+* Tuning the model's parameters is done using reinforcement learning. If the parameters for tuning are not specified, the default values in the configuration file will be used.
+
+* [Inductive Conformal Prediction (ICP)](https://jmlr.csail.mit.edu/papers/volume9/shafer08a/shafer08a.pdf) is used to calibrate the model for __quantifying forecasting uncertainty__. Based on the defined training metric, the conformity score will be calculated. As a result of such calibration, we are able to generate a confidence interval rather than a point estimate.
 
 
 
