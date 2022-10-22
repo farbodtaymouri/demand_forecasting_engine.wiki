@@ -1,4 +1,4 @@
-# Data Modeling and Problem Formulation
+# Data Modeling and Forecasting Architecture
 
 As mentioned in [Data Aggregation and Granularity Level](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check#data-aggregation-and-granularity-level), the points estimate of the demand can be done at different granularity levels. Thus, regardless of the underlying algorithm, the point estimate of the demand at an arbitrary aggregation level is defined as follows:
 
@@ -64,6 +64,12 @@ Given the unit cell defined in the previous section, the training architecture a
 * For training, we feed each unit cell with the observed demand and the contextual feature matrices and we get the forecasting vector which then can be compared with the corresponding ground truth vector to calculate the error and backpropagate it to update the cell weights.
 
 * For inference, since we do not have the ground truth demand values, the demand matrix at each step is based on the predictions from the previous steps. Although this way provides both long and short-term forecasting, it cascades the error from one step to the other step. 
+
+
+# Training, Tuning, and Calibration
+
+
+
 
 ## Training Metric
 
