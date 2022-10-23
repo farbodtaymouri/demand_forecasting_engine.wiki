@@ -8,8 +8,8 @@ All the developed codes in this repository follow Python Enhances Proposals 8 (P
 # Table of Contents
 1. [Data Preprocessing and Quality Check](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Data-preprocessing-and-Quality-Check)
 2. [Model Training and Tuning](#example2)
-3. [Model Serving and Deployment](#third-example)
-4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
+3. [Model Serving and Deployment](https://github.com/farbodtaymouri/demand_forecasting_engine/wiki/Model-Serving-and-Deployment)
+
 
 
 
