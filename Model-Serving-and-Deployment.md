@@ -15,5 +15,7 @@ Deployment for training is done via several AWS services which allows CI/CD. In 
 
 * Every time a new batch of data is added to the Serving Amazon S3, inference or serving is initiated. SageMaker runs inference on the deployment server using the input file or its location. The demand forecasting values are provided in another S3 bucket. Depending on the downstream application, the output format can be configured (CSV, Parquet, JSON, etc.). 
 
-* Data drift prediction: 
+* Data drift prediction: Data drift occurs when the distribution of input data for serving differs from that of the training S3 bucket. In such a case, the event handler (lambda function) triggers the retraining process for all input features.
+
+* Model drift : The detection of model drift is achieved by comparing the number of ground truth values that fall outside of the provided confidence bands over a given period of time, such as 10 days. AWS Lambda triggers a retraining task if the total number of such predictions exceeds a certain threshold value.
 
