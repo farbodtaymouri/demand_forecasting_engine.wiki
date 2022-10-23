@@ -15,3 +15,5 @@ Deployment for training is done via several AWS services which allows CI/CD. In 
 
 * Every time a new batch of data is added to the Serving Amazon S3, inference or serving is initiated. SageMaker runs inference on the deployment server using the input file or its location. The demand forecasting values are provided in another S3 bucket. Depending on the downstream application, the output format can be configured (CSV, Parquet, JSON, etc.). 
 
+* Data drift prediction: 
+
