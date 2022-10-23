@@ -73,7 +73,7 @@ Such values can be changed from the input configuration file.
 
 * In order to train and evaluate the performance more accurately, it is highly recommended to use a dataset that provides enough observations to account for periodic or seasonal effects.
 
-* To understand which parameters of the architecture can be configured, see the configuration file.
+* To understand which parameters of the architecture can be configured (e.g., the batch size, epochs, weight initialization method, etc.), see the configuration file.
 
 * Tuning the model's parameters is done using reinforcement learning. If the parameters for tuning are not specified, the default values in the configuration file will be used.
 
