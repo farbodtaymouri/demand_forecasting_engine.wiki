@@ -1,1 +1,1 @@
-tba
+There are a few assumptions and limitations associated with the demand forecast engine in this repository, as follows:
